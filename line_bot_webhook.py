@@ -161,4 +161,4 @@ def reply_message(reply_token: str, text: str):
 
 if __name__ == "__main__":
     # 常時起動しておくWebhookサーバー
-    app.run(host="0.0.0.0", port=8000)
+    app.run(host="0.0.0.0", port=int(os.environ.get("WEBHOOK_PORT", "8000")))

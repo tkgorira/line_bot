@@ -1,0 +1,16 @@
+[Unit]
+Description=LINE Bot webhook server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/line_bot
+EnvironmentFile=/home/pi/line_bot/.env
+ExecStart=/home/pi/line_bot/.venv/bin/python /home/pi/line_bot/line_bot_webhook.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

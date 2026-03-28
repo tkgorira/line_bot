@@ -1,0 +1,6 @@
+version: 2
+authtoken: REPLACE_WITH_NGROK_AUTHTOKEN
+tunnels:
+  line-bot:
+    proto: http
+    addr: 8000

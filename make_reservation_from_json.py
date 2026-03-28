@@ -8,8 +8,8 @@ import datetime as dt
 import pandas as pd
 
 # ===== 設定 =====
-JSON_DIR = Path(r"C:\json_backup")                      # JSONが入っているフォルダ
-RESERVE_XLSX = Path(r"C:\json_backup\reservation.xlsx") # 出力するExcelファイル
+JSON_DIR = Path(os.environ.get("JSON_DIR", "json_backup"))
+RESERVE_XLSX = Path(os.environ.get("RESERVATION_EXCEL_PATH", str(JSON_DIR / "reservation.xlsx")))
 # =================
 
 

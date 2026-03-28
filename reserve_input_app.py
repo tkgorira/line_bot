@@ -9,7 +9,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 # 読み込む予約台帳のパス
-EXCEL_PATH = Path(r"C:\json_backup\reservation.xlsx")
+EXCEL_PATH = Path(os.environ.get("RESERVATION_EXCEL_PATH", "reservation.xlsx"))
 
 
 def extract_last4_digits(car_no: str) -> str:

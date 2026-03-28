@@ -1,0 +1,9 @@
+[Unit]
+Description=Run 7-day reservation reminder every morning
+
+[Timer]
+OnCalendar=*-*-* 09:05:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=LINE Bot batch for 60-day shaken reminder
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=pi
+WorkingDirectory=/home/pi/line_bot
+EnvironmentFile=/home/pi/line_bot/.env
+ExecStart=/home/pi/line_bot/.venv/bin/python /home/pi/line_bot/line_bot_batch.py

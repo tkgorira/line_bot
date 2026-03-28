@@ -8,8 +8,8 @@ import re
 import pandas as pd
 
 # ===== 設定 =====
-JSON_DIR = Path(r"C:\json_backup")                    # JSON が溜まるフォルダ
-RESERVATION_XLSX = JSON_DIR / "reservation.xlsx"      # 予約台帳
+JSON_DIR = Path(os.environ.get("JSON_DIR", "json_backup"))
+RESERVATION_XLSX = Path(os.environ.get("RESERVATION_EXCEL_PATH", str(JSON_DIR / "reservation.xlsx")))
 # =================
 
 
